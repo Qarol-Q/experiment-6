@@ -136,7 +136,7 @@ plt.savefig('acc_curve.png', dpi=200)
 ### 三、实验结果与分析
 
 1. 训练过程分析
-2. 
+
 实验中每个 epoch 输出训练损失、训练准确率、测试损失和测试准确率。以 10 个 epoch 为例，可观察到以下现象：
 
 第 1 个 epoch 结束后，测试准确率即可达到较高水平，说明 ImageNet 预训练权重提供了良好的通用特征提取能力；
@@ -145,24 +145,15 @@ plt.savefig('acc_curve.png', dpi=200)
 
 训练准确率通常高于测试准确率，在小样本（600 张训练样本）条件下存在一定过拟合趋势。
 
-将终端输出填入下表：
+![图片](d1fd3106a09f56ce28225c22ec81ad1f.png)
 
-Epoch	Train Loss	Train Acc	Test Loss	Test Acc
-1				
-2				
-3				
-4				
-5				
-6				
-7				
-8				
-9				
-10				
-测试损失曲线与测试准确率曲线如下图所示（请插入实际运行生成的 loss_curve.png 与 acc_curve.png）：
+![图片](d3a84905dd37e8c893ef21ee2ddb5fb4.png)
 
-【此处插入 loss_curve.png】
+测试损失曲线与测试准确率曲线如下图所示：
 
-【此处插入 acc_curve.png】
+![图片](loss_curve.png)
+
+![图片](acc_curve.png)
 
 #### 2. 测试结果分析
 迁移学习效果明显：仅使用 600 张训练样本，Inception-v3 在 10 个 epoch 内即可取得较好的测试准确率，说明预训练权重有效迁移了 ImageNet 的通用视觉特征；
